@@ -24,6 +24,7 @@ import { AuthProvider } from './lib/auth';
 import { ToastProvider } from './components/Toast';
 import Home from './nc/Home';
 import Apply from './nc/Apply';
+import { Investors, Jobs, About } from './nc/Pages';
 
 export default function App() {
   useEffect(function() {
@@ -39,6 +40,9 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/apply" element={<Apply />} />
+            <Route path="/investors" element={<Investors />} />
+            <Route path="/jobs" element={<Jobs />} />
+            <Route path="/about" element={<About />} />
             <Route path="/school/*" element={<School />} />
             <Route path="/interview" element={<AIInterview />} />
             <Route path="/pe" element={<NoCaPE />} />

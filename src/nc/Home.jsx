@@ -42,7 +42,10 @@ export default function Home() {
       <div className={'menu' + (menu ? ' is-open' : '')} aria-hidden={!menu}>
         <button type="button" onClick={function () { setMenu(false); }}>Close</button>
         <Link to="/apply">Apply</Link>
+        <Link to="/investors">Investors</Link>
         <Link to="/blog">Insights</Link>
+        <Link to="/jobs">Jobs</Link>
+        <Link to="/about">About</Link>
         <Link to="/orb1t">ORB1T</Link>
         <Link to="/founder-space">Founder Space</Link>
       </div>
@@ -142,7 +145,7 @@ export default function Home() {
 
       <footer>
         <div>© 2026 NoCap VC · Built in India, for the world. We introduce; we don't invest.</div>
-        <div className="ls"><Link to="/apply">Apply</Link><Link to="/blog">Insights</Link><Link to="/orb1t">ORB1T</Link><Link to="/founder-space">Founder Space</Link></div>
+        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">Insights</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link><Link to="/orb1t">ORB1T</Link><Link to="/founder-space">Founder Space</Link></div>
       </footer>
     </div>
   );

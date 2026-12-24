@@ -232,3 +232,6 @@ body.nc-on.nc-apply{padding-bottom:calc(60*var(--u))}
 
 
 body.nc-on::before{display:none}
+
+.nc .menu:not(.is-open){visibility:hidden}
+.nc .menu{overflow-y:auto}
