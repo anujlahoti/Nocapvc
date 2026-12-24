@@ -4,8 +4,6 @@ import ReactGA from 'react-ga4';
 import School from './components/School/School';
 import AIInterview from './components/AIInterview';
 import NoCaPE from './components/NoCap_PE';
-import Blog from './pages/Blog';
-import BlogPost from './pages/BlogPost';
 import FounderSpaceLanding from './pages/founder-space/FounderSpaceLanding';
 import Onboarding from './pages/founder-space/Onboarding';
 import Profile from './pages/founder-space/Profile';
@@ -25,6 +23,8 @@ import { ToastProvider } from './components/Toast';
 import Home from './nc/Home';
 import Apply from './nc/Apply';
 import { Investors, Jobs, About } from './nc/Pages';
+import Insights from './nc/Insights';
+import Article from './nc/Article';
 
 export default function App() {
   useEffect(function() {
@@ -46,8 +46,9 @@ export default function App() {
             <Route path="/school/*" element={<School />} />
             <Route path="/interview" element={<AIInterview />} />
             <Route path="/pe" element={<NoCaPE />} />
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="/blog" element={<Insights />} />
+            <Route path="/insights" element={<Insights />} />
+            <Route path="/blog/:slug" element={<Article />} />
             <Route path="/founder-space" element={<FounderSpaceLanding />} />
             <Route path="/founder-space/onboarding" element={<Onboarding />} />
             <Route path="/founder-space/feed" element={<FeedPage />} />

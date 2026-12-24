@@ -33,12 +33,14 @@ export default function Shell({ title, lead, children }) {
         <Link to="/">Home</Link><NavLinks />
       </div>
       <main id="main">
-        <section className="hero" style={{ height: 'calc(300*var(--u))' }}>
-          <div className="sq" aria-hidden="true">V</div>
-          <h1 className="big-t">{title.map(function (t) { return <span key={t}>{t}</span>; })}</h1>
-          <div className="lab-l">{lead[0]}</div>
-          <p className="stmt">{lead[1]}</p>
-        </section>
+        {title ? (
+          <section className="hero" style={{ height: 'calc(300*var(--u))' }}>
+            <div className="sq" aria-hidden="true">V</div>
+            <h1 className="big-t">{title.map(function (t) { return <span key={t}>{t}</span>; })}</h1>
+            <div className="lab-l">{lead[0]}</div>
+            <p className="stmt">{lead[1]}</p>
+          </section>
+        ) : null}
         {children}
       </main>
       <footer>
