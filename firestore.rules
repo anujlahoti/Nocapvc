@@ -28,7 +28,9 @@ service cloud.firestore {
     // ──────────────────────────────────────────────
     match /users/{uid} {
 
-      allow read: if true;
+      // Signed-in only (was public: exposed emails/locations to anyone holding the web key).
+      // TODO: move email/contactEmail/lat/lng to a private subdoc, keep public fields only.
+      allow read: if isAuth();
 
       // User creates their own profile for the first time
       allow create: if isOwner(uid)
@@ -213,7 +215,8 @@ service cloud.firestore {
       // Author can update their journey content
       allow update: if isAuth()
         && resource.data.authorUid == request.auth.uid
-        && request.resource.data.authorUid == resource.data.authorUid;
+        && request.resource.data.authorUid == resource.data.authorUid
+        && request.resource.data.status == resource.data.status;
 
       // Anyone can increment viewCount
       allow update: if isAuth()
