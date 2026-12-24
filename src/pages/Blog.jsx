@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { posts, CATEGORIES, getFeaturedPost } from '../blog/BlogData';
 import './Blog.css';
 
-const TICKER_TEXT = '76K+ FOUNDERS IN COMMUNITY · 2 PARTNER INCUBATORS · 5 ANGEL INVESTORS & VCs · 100% RESPONSE GUARANTEED · INDIA\'S FOUNDER-FIRST FUNDING LAYER · AI-POWERED SCREENING · 14-DAY FEEDBACK GUARANTEE · ';
+const TICKER_TEXT = 'BUILT IN INDIA, FOR THE WORLD · DEEPTECH · AI · CONSUMER · FOUNDER STORIES · INSIGHTS · ';
 const GOOGLE_SCRIPT_URL = process.env.REACT_APP_GOOGLE_SCRIPT_URL;
 
 function CategoryTag({ categoryId, label, style }) {

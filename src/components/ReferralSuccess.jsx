@@ -6,7 +6,7 @@ export default function ReferralSuccess({ referralCode, founderName }) {
 
   const firstName = founderName?.split(' ')[0] || 'Founder';
   const referralLink = `https://nocapvc.in?ref=${referralCode}`;
-  const waMessage = `I just applied to NoCap VC — India's first AI-powered funding platform. One form reaches multiple investors, you get structured feedback in 14 days, it's free. Apply here: ${referralLink}`;
+  const waMessage = `I just applied to NoCap VC — a team that reads founder applications and introduces the strongest to investors who fit. Apply here: ${referralLink}`;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(referralLink).catch(() => {
@@ -26,16 +26,14 @@ export default function ReferralSuccess({ referralCode, founderName }) {
       <div className="ref-icon">🎯</div>
       <div className="ref-title">You're <em>in.</em></div>
       <p className="ref-body">
-        Application submitted, {firstName}. Our partners review within <strong>14 days.</strong>
-        <br />
-        <span className="ref-promise">No ghosting. That's the NoCap promise.</span>
+        Application submitted, {firstName}. A person at NoCap VC will read it.
       </p>
 
       <div className="ref-divider" />
 
       <div className="ref-share-block">
         <div className="ref-share-label">YOUR REFERRAL IS YOUR SIGNAL</div>
-        <p className="ref-share-sub">Investors evaluate networks, not just ideas. Founders who refer quality builders rank higher in our selection — your referral reflects directly on you.</p>
+        <p className="ref-share-sub">Know a founder who should apply? Share your link.</p>
 
         <div className="ref-link-box">
           <span className="ref-link-text">{referralLink}</span>
