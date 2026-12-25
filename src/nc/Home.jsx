@@ -55,7 +55,7 @@ export default function Home() {
       <main id="main">
         <section className="hero" id="top">
           <div className="sq" aria-hidden="true">V</div>
-          <h1 className="big-t"><span>Built in <br className="mb" />India,</span><span>for the world.</span></h1>
+          <h1 className="big-t"><span>Built in India,</span><span>for the world.</span></h1>
           <div className="cp">NoCap VC © 2026</div><i className="cp-d" />
           <img className="ridge" src="/nc/ridge.svg" alt="" />
           <div className="lab-l">Who we are:</div>
