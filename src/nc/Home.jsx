@@ -27,7 +27,8 @@ var AREAS = [
 ];
 
 /* Update these as the numbers change. */
-var STATS = '250 applications read so far · 31 investor meetings set up · 3 startups taken to investors';
+var NUMS = [['250', 'applications read', 'applications read so far'], ['31', 'investor meetings set up', 'investor meetings set up'], ['3', 'startups taken to investors', 'startups taken to investors']];
+var STATS = NUMS.map(function (n) { return n[0] + ' ' + n[2]; }).join(' · ');
 
 var u = function (n) { return { left: 'calc(' + n + '*var(--u))' }; };
 
@@ -54,13 +55,18 @@ export default function Home() {
       <main id="main">
         <section className="hero" id="top">
           <div className="sq" aria-hidden="true">V</div>
-          <h1 className="big-t"><span>Built in India,</span><span>for the world.</span></h1>
+          <h1 className="big-t"><span>Built in <br className="mb" />India,</span><span>for the world.</span></h1>
           <div className="cp">NoCap VC © 2026</div><i className="cp-d" />
           <img className="ridge" src="/nc/ridge.svg" alt="" />
           <div className="lab-l">Who we are:</div>
           <p className="stmt">Founders who made their own way. We make the introduction.</p>
           <Link className="lnk" to="/apply"><span aria-hidden="true">→</span> Apply as a founder</Link>
+          <Link className="nbtn mhero" to="/apply"><span>Apply as a founder</span><span aria-hidden="true">→</span></Link>
         </section>
+
+        <div className="proof" aria-label="So far">
+          {NUMS.map(function (n) { return <div key={n[0]}><b>{n[0]}</b><span>{n[1]}</span></div>; })}
+        </div>
 
         <section className="nsec" id="who">
           <div className="hd"><div className="no">1:</div><h2>Who we look for</h2><i className="dotr" />
