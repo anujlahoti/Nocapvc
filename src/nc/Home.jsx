@@ -15,16 +15,19 @@ var latest = posts.slice().sort(function (a, b) { return new Date(b.date) - new 
 
 var STEPS = [
   ['Apply.', 'Tell us what you have built.'],
-  ['We read.', 'Every application, by a person.'],
+  ['We read.', 'What you are building, who needs it, why it wins.'],
   ['We introduce.', 'To investors whose mandates fit.'],
   ['You take it from there.', 'Founder to investor, directly.'],
 ];
 
 var AREAS = [
-  ['Deeptech', 'Science-heavy companies, from lab bench to factory floor.'],
-  ['AI', 'Models and agents shaped for Indian languages and data, not thin wrappers.'],
-  ['Consumer', 'Brands and apps that earn daily trust across Bharat, not just metros.'],
+  ['Deeptech', 'Physical AI and robotics, semiconductors, space and defence, advanced materials, climate and energy hardware, biotech.'],
+  ['AI', 'AI-native companies solving hard, specific problems. Vertical AI, agents, infrastructure and applied research.'],
+  ['Consumer', 'D2C brands, fintech, health and wellness, education, commerce, consumer AI.'],
 ];
+
+/* Update these as the numbers change. */
+var STATS = '250 applications read so far · 31 investor meetings set up · 3 startups taken to investors';
 
 var u = function (n) { return { left: 'calc(' + n + '*var(--u))' }; };
 
@@ -43,7 +46,7 @@ export default function Home() {
         <button type="button" onClick={function () { setMenu(false); }}>Close</button>
         <Link to="/apply">Apply</Link>
         <Link to="/investors">Investors</Link>
-        <Link to="/blog">Insights</Link>
+        <Link to="/blog">NoCap</Link>
         <Link to="/jobs">Jobs</Link>
         <Link to="/about">About</Link>
       </div>
@@ -63,7 +66,7 @@ export default function Home() {
           <div className="hd"><div className="no">1:</div><h2>Who we look for</h2><i className="dotr" />
             <div className="lab"><span style={u(10)}>Section</span><span style={u(196)}>Description</span></div></div>
           <div className="rw"><div className="k">Ethos:</div><div className="v">
-            <p className="eth">Some founders start with a path. Others <mark className="m3">cut one</mark>. We read for the <mark className="m1">second kind</mark>: the ones who shipped without permission, stayed when it got hard, and <mark className="m2">found a way anyway</mark>.</p>
+            <p className="eth">Some founders start with a path. Others <mark className="m3">cut one</mark>. We read for the <mark className="m1">second kind</mark>: the ones who shipped without permission, stayed when it got hard, and <mark className="m2">found a way anyway</mark>. We look for the one who cared enough to solve the detail everyone else skipped.</p>
             <div className="btns"><Link className="nbtn" to="/apply"><span>Apply as a founder</span><span aria-hidden="true">→</span></Link></div>
           </div></div>
         </section>
@@ -72,7 +75,7 @@ export default function Home() {
           <div className="hd tall"><div className="no">2:</div><h2>How we work</h2><i className="dotr" />
             <div className="rule" style={{ left: 'calc(364*var(--u))', right: 'calc(21*var(--u))', top: 'calc(135*var(--u))', gridTemplateColumns: 'calc(167*var(--u)) 1fr' }}>
               <b>What we do:</b>
-              <p>We read founder applications and introduce the strongest to investors whose mandates fit, with our name on the introduction.</p>
+              <p><strong>Someone is solving a problem the rest of us learned to live with.</strong> Apply, and we'll read it properly. We dig into what you're building, who needs it, and why it wins. If it holds up, we introduce you to investors whose focus matches yours.</p>
             </div>
             <div className="lab"><span style={u(10)}>Section</span><span style={u(196)}>Steps</span><span style={u(364)}>Description</span></div></div>
           {STEPS.map(function (s, n) {
@@ -83,12 +86,13 @@ export default function Home() {
               </div>
             );
           })}
+          <div className="rw"><div className="k">So far:</div><div className="v"><p className="eth">{STATS}</p></div></div>
         </section>
 
         <section className="panel" id="look">
           <h2 className="big-t"><span>What we</span><span>look at</span></h2>
           <img className="leaf" src="/nc/leaf.svg" alt="" />
-          <p className="stmt">From first prototype to Series A.</p>
+          <p className="stmt">Seed and Series A. Pre-seed, when the insight is rare and the proof is early.</p>
           <div className="card">
             {AREAS.map(function (a) {
               return <div className="r" key={a[0]}><b>{a[0]}</b><span>{a[1]}</span></div>;
@@ -96,6 +100,8 @@ export default function Home() {
             <div className="go"><Link to="/apply"><span aria-hidden="true">→</span> Apply</Link></div>
           </div>
         </section>
+
+        <Link className="strip" to="/blog"><b>NoCap.</b><span>Founder stories and funding news from India's early-stage builders.</span><em>Read it →</em></Link>
 
         <section className="nsec" id="ins">
           <div className="hd"><div className="no">4:</div><h2>Insights</h2><i className="dotr" />
@@ -128,7 +134,7 @@ export default function Home() {
             </div>
           </div>
           <div className="rule" style={{ position: 'relative', gridColumn: 4, marginTop: 'calc(11*var(--u))', display: 'block', alignSelf: 'start' }}>
-            <p>NoCap VC reads founder applications and introduces the strongest to investors whose mandates fit, with our name on the introduction.</p><p>&nbsp;</p>
+            <p>Apply, and we'll read it properly. We dig into what you're building, who needs it, and why it wins. If it holds up, we introduce you to investors whose focus matches yours.</p><p>&nbsp;</p>
             <p>We don't invest ourselves. We help founders reach the right capital, fast.</p>
           </div></div>
         </section>
@@ -136,14 +142,14 @@ export default function Home() {
         <section className="band" id="contact">
           <img src="/nc/band.svg" alt="" />
           <div className="l">Connect with us:</div>
-          <p className="m">Your way is the credential. Tell us what you are building.</p>
+          <p className="m">If we don't try, who else will? Tell us what you're building.</p>
           <Link className="r" to="/apply"><span aria-hidden="true">→</span> Apply now</Link>
         </section>
       </main>
 
       <footer>
         <div>© 2026 NoCap VC · Built in India, for the world. We introduce; we don't invest.</div>
-        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">Insights</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link></div>
+        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">NoCap</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link></div>
       </footer>
     </div>
   );
