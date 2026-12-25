@@ -46,7 +46,6 @@ export default function Home() {
         <Link to="/blog">Insights</Link>
         <Link to="/jobs">Jobs</Link>
         <Link to="/about">About</Link>
-        <Link to="/founder-space">Founder Space</Link>
       </div>
 
       <main id="main">
@@ -144,7 +143,7 @@ export default function Home() {
 
       <footer>
         <div>© 2026 NoCap VC · Built in India, for the world. We introduce; we don't invest.</div>
-        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">Insights</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link><Link to="/founder-space">Founder Space</Link></div>
+        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">Insights</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link></div>
       </footer>
     </div>
   );
