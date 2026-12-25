@@ -566,7 +566,7 @@ export const posts = [
     faqs: [
       { q: 'What is the best incubator for early-stage startups in India?', a: 'For technology startups: SINE IIT Bombay. For social impact, agritech, or cleantech: CIIE IIM Ahmedabad. For any sector at idea or prototype stage: NSRCEL IIM Bangalore, which explicitly supports very early-stage founders. For scale and corporate partnerships: T-Hub Hyderabad.' },
       { q: 'Do Indian incubators provide funding?', a: 'Yes. IIT and IIM-affiliated incubators typically provide ₹25–50 lakh in seed funding. Private incubators like 100X.VC provide ₹25 lakh for 1.5% equity. Government-backed incubators like T-Hub primarily offer workspace, mentorship, and investor network access rather than direct capital.' },
-      { q: 'How do I apply to an incubator in India?', a: 'Most incubators have online applications on their official websites. NoCap VC sends one application to multiple partner incubators simultaneously, removing the need to research and apply individually.' },
+      { q: 'How do I apply to an incubator in India?', a: 'Most incubators have online applications on their official websites. NoCap VC reads founder applications and introduces the strongest to investors whose mandates fit, so you apply once instead of researching every programme.' },
       { q: 'Is DPIIT recognition required to join an Indian incubator?', a: 'Not required at application stage, but most recognised incubators will ask you to apply for DPIIT recognition during or after the incubation period. The process is free and takes 2–10 business days at startupindia.gov.in.' },
     ],
     title: 'Best Incubators in India for Early-Stage Startups (2025 List)',
@@ -636,7 +636,7 @@ India's largest angel network and incubation platform by deal volume. VCats writ
 
 <div class="bp-takeaway">
   <div class="bp-takeaway-label">THE SHORTCUT</div>
-  NoCap VC sends your single application to 2 partner incubators and 5 angel investors simultaneously. You do not need to know which incubator to target or research each programme separately. One form, structured feedback in 14 days. Apply free at nocapvc.in.
+  NoCap VC reads founder applications and introduces the strongest to investors whose mandates fit. You do not need to research every programme separately. Apply free at nocapvc.in.
 </div>
     `
   },
@@ -647,7 +647,7 @@ India's largest angel network and incubation platform by deal volume. VCats writ
     faqs: [
       { q: 'Can I get startup funding in India without knowing any investors?', a: 'Yes. Platforms like LVX (formerly LetsVenture), AngelList India, Indian Angel Network, Inflection Point Ventures, and NoCap VC evaluate applications on merit without requiring introductions from existing portfolio founders or investors.' },
       { q: 'How do first-time Indian founders get their first funding?', a: 'Most first funding for unknown founders comes through structured platforms (NoCap VC, LVX, AngelList India), incubator programmes (NSRCEL, SINE, T-Hub), or government schemes (SIDBI Startup Fund, Startup India Seed Fund). A strong application with evidence of demand matters more than network access at this stage.' },
-      { q: 'What is the fastest way to get seed funding in India?', a: 'Build evidence first — any paying customer, active users, or a waitlist of validated demand. Then apply through structured platforms that can surface your application to multiple investors simultaneously. NoCap VC sends one application to 5 angel investors and 2 incubators with structured feedback within 14 days.' },
+      { q: 'What is the fastest way to get seed funding in India?', a: 'Build evidence first — any paying customer, active users, or a waitlist of validated demand. Then apply through structured platforms that can surface your application to multiple investors simultaneously. NoCap VC reads founder applications and introduces the strongest to investors whose mandates fit.' },
     ],
     title: 'How to Get Startup Funding in India Without Connections',
     excerpt: 'Most Indian founders believe you need to know someone to get funded. The data says otherwise. Here is the systematic approach that works — regardless of your network.',
@@ -705,7 +705,7 @@ India's largest angel network and incubation platform by deal volume. VCats writ
 
 <h2>The structural shortcut</h2>
 
-<p>NoCap VC exists specifically to solve the connection problem. One application reaches 2 partner incubators and 5 angel investors simultaneously — evaluated on the merit of your answers, not on who introduced you. Every founder gets structured feedback within 14 days. It is free.</p>
+<p>NoCap VC exists specifically to solve the connection problem. We read every application and introduce the strongest founders to investors whose mandates fit. It is free for founders.</p>
 
 <div class="bp-takeaway">
   <div class="bp-takeaway-label">THE SEQUENCE THAT WORKS</div>
@@ -863,7 +863,7 @@ India's largest angel network and incubation platform by deal volume. VCats writ
 
 <div class="bp-takeaway">
   <div class="bp-takeaway-label">START HERE</div>
-  Before approaching any individual angel, apply to NoCap VC. One form reaches 5 angel investors and VCs plus 2 partner incubators. Structured feedback in 14 days. Free for founders. nocapvc.in
+  Before approaching any individual angel, apply to NoCap VC. We read founder applications and introduce the strongest to investors whose mandates fit. Free for founders. nocapvc.in
 </div>
     `
   },
@@ -1220,7 +1220,7 @@ BITS Pilani has produced a disproportionate number of Indian startup founders an
 
 <p><strong>46. Startup India Seed Fund Scheme (DPIIT)</strong> — Government grant/debt for DPIIT-recognised startups. ₹20L–₹50L. No equity taken. seedfund.startupindia.gov.in</p>
 
-<p><strong>47. NoCap VC</strong> — One application reaches 5 angel investors and VCs + 2 partner incubators. Structured feedback guaranteed within 14 days. Free for founders. <em>Apply:</em> nocapvc.in</p>
+<p><strong>47. NoCap VC</strong> — We read founder applications and introduce the strongest to investors whose mandates fit. Free for founders. <em>Apply:</em> nocapvc.in</p>
 
 <h2>How to approach: the three rules that actually work</h2>
 
@@ -1234,7 +1234,7 @@ BITS Pilani has produced a disproportionate number of Indian startup founders an
 
 <div class="bp-takeaway">
   <div class="bp-takeaway-label">WHERE TO START</div>
-  Apply to NoCap VC first. One form — 12 minutes — reaches 5 angel investors and VCs plus 2 partner incubators simultaneously. You get structured feedback within 14 days regardless of the outcome. It is the fastest way to get your pitch in front of multiple investors at once, with guaranteed feedback. Apply free at nocapvc.in
+  Apply to NoCap VC first. The form takes about 12 minutes. We read founder applications and introduce the strongest to investors whose mandates fit. Apply free at nocapvc.in
 </div>
     `
   }
@@ -1534,7 +1534,7 @@ BITS Pilani has produced a disproportionate number of Indian startup founders an
 
 <div class="bp-takeaway">
   <div class="bp-takeaway-label">WHAT TO DO WITH THIS</div>
-  If you are building an AI startup in India, apply to NoCap VC. Our partner investors include angels who are actively tracking the Indian AI ecosystem — and our AI interview is specifically designed to surface whether your insight is structural or derivative. One form, 14-day feedback guarantee. Free at nocapvc.in
+  If you are building an AI startup in India, apply to NoCap VC. Our partner investors include angels who are actively tracking the Indian AI ecosystem — and our AI interview is specifically designed to surface whether your insight is structural or derivative. Free at nocapvc.in
 </div>
     `
   },

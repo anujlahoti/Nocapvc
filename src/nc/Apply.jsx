@@ -10,7 +10,7 @@ import './nc.css';
   referral_code and submitted_at) are the same as the previous form, so the Apps Script and
   the sheet behind it are unchanged. Differences, flagged to the owner:
    - removed the unverifiable "3x more responses" claim from the video hint
-   - the submit note no longer promises 14-day feedback
+   - the submit note makes no feedback-timeline promise
    - light format checks on email and link fields
 */
 
