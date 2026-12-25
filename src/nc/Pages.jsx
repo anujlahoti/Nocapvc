@@ -70,7 +70,7 @@ export function About() {
   return (
     <Shell title={['We read.', 'We introduce.']} lead={['About:', 'Founders who made their own way. We make the introduction.']}>
       <Block n="1" title="Who we are" rows={[
-        <Row k="NoCap VC:" key="a"><p className="eth">We read founder applications and introduce the strongest to investors whose mandates fit, with our name on the introduction. We do not invest ourselves.</p></Row>,
+        <Row k="NoCap VC:" key="a"><p className="eth">We read founder applications and introduce the strongest to investors whose focus matches theirs. We do not invest ourselves.</p></Row>,
         <Row k="Community:" key="b"><p className="eth">Founders and builders follow us on Instagram at @nocapvc, where we share founder stories and what we learn.</p></Row>,
       ]} />
       <Block n="2" title="What we look for" rows={[

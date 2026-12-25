@@ -11,7 +11,7 @@ export function NavLinks() {
     <>
       <Link to="/apply">Apply</Link>
       <Link to="/investors">Investors</Link>
-      <Link to="/blog">Insights</Link>
+      <Link to="/blog">NoCap</Link>
       <Link to="/jobs">Jobs</Link>
       <Link to="/about">About</Link>
     </>

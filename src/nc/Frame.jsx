@@ -8,6 +8,7 @@ export default function Frame({ tabLabel, tabTo, tabIcon, onMenu, closeTo }) {
         <i className="lv" /><i className="lt" /><i className="ov" /><i className="ot" />
         <b className="n1">N</b><b className="n2">C</b>
       </div>
+      <Link className="tab nw" to="/blog"><span>NoCap</span><i aria-hidden="true" /></Link>
       <Link className="tab ct" to={tabTo}><span>{tabLabel}</span><span aria-hidden="true">{tabIcon}</span></Link>
       {onMenu ? (
         <button className="tab mn" type="button" onClick={onMenu} aria-label="Open menu"><span /></button>
