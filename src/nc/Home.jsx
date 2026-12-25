@@ -61,7 +61,6 @@ export default function Home() {
           <div className="lab-l">Who we are:</div>
           <p className="stmt">Founders who made their own way. We make the introduction.</p>
           <Link className="lnk" to="/apply"><span aria-hidden="true">→</span> Apply as a founder</Link>
-          <Link className="nbtn mhero" to="/apply"><span>Apply as a founder</span><span aria-hidden="true">→</span></Link>
         </section>
 
         <div className="proof" aria-label="So far">
