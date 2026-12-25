@@ -1,8 +1,7 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import ReactGA from 'react-ga4';
 import School from './components/School/School';
-import AIInterview from './components/AIInterview';
 import NoCaPE from './components/NoCap_PE';
 import FounderSpaceLanding from './pages/founder-space/FounderSpaceLanding';
 import Onboarding from './pages/founder-space/Onboarding';
@@ -17,7 +16,6 @@ import ProfessionalJourneyPage from './pages/founder-space/ProfessionalJourneyPa
 import EventsFeed from './pages/founder-space/EventsFeed';
 import CreateEvent from './pages/founder-space/CreateEvent';
 import EventPage from './pages/founder-space/EventPage';
-import ORB1T from './pages/orb1t/ORB1T';
 import { AuthProvider } from './lib/auth';
 import { ToastProvider } from './components/Toast';
 import Home from './nc/Home';
@@ -44,7 +42,7 @@ export default function App() {
             <Route path="/jobs" element={<Jobs />} />
             <Route path="/about" element={<About />} />
             <Route path="/school/*" element={<School />} />
-            <Route path="/interview" element={<AIInterview />} />
+            <Route path="/interview" element={<Navigate to="/" replace />} />
             <Route path="/pe" element={<NoCaPE />} />
             <Route path="/blog" element={<Insights />} />
             <Route path="/insights" element={<Insights />} />
@@ -62,7 +60,7 @@ export default function App() {
             <Route path="/founder-space/events" element={<EventsFeed />} />
             <Route path="/founder-space/events/create" element={<CreateEvent />} />
             <Route path="/founder-space/events/:eventId" element={<EventPage />} />
-            <Route path="/orb1t" element={<ORB1T />} />
+            <Route path="/orb1t" element={<Navigate to="/" replace />} />
           </Routes>
         </ToastProvider>
       </AuthProvider>

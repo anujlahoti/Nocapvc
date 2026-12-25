@@ -14,7 +14,6 @@ export function NavLinks() {
       <Link to="/blog">Insights</Link>
       <Link to="/jobs">Jobs</Link>
       <Link to="/about">About</Link>
-      <Link to="/orb1t">ORB1T</Link>
       <Link to="/founder-space">Founder Space</Link>
     </>
   );
