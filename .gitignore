@@ -15,3 +15,7 @@
 .DS_Store
 npm-debug.log*
 package-lock.zip
+
+# Cloud Functions deps (were committed by mistake)
+functions/node_modules/
+.vercel

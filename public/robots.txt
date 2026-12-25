@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /founder-space/admin
+Disallow: /interview
+Disallow: /api/
+
+Sitemap: https://www.nocapvc.in/sitemap.xml
