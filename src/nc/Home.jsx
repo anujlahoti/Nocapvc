@@ -75,7 +75,7 @@ export default function Home() {
           <div className="hd tall"><div className="no">2:</div><h2>How we work</h2><i className="dotr" />
             <div className="rule" style={{ left: 'calc(364*var(--u))', right: 'calc(21*var(--u))', top: 'calc(135*var(--u))', gridTemplateColumns: 'calc(167*var(--u)) 1fr' }}>
               <b>What we do:</b>
-              <p><strong>Someone is solving a problem the rest of us learned to live with.</strong> Apply, and we'll read it properly. We dig into what you're building, who needs it, and why it wins. If it holds up, we introduce you to investors whose focus matches yours.</p>
+              <p><strong>Someone is solving a problem the rest of us learned to live with.</strong> Tell us about it. We'll read it, test it, and take the ones that hold up to the investors who'd want to see them.</p>
             </div>
             <div className="lab"><span style={u(10)}>Section</span><span style={u(196)}>Steps</span><span style={u(364)}>Description</span></div></div>
           {STEPS.map(function (s, n) {
@@ -134,7 +134,7 @@ export default function Home() {
             </div>
           </div>
           <div className="rule" style={{ position: 'relative', gridColumn: 4, marginTop: 'calc(11*var(--u))', display: 'block', alignSelf: 'start' }}>
-            <p>Apply, and we'll read it properly. We dig into what you're building, who needs it, and why it wins. If it holds up, we introduce you to investors whose focus matches yours.</p><p>&nbsp;</p>
+            <p>Tell us about it. We'll read it, test it, and take the ones that hold up to the investors who'd want to see them.</p><p>&nbsp;</p>
             <p>We don't invest ourselves. We help founders reach the right capital, fast.</p>
           </div></div>
         </section>
