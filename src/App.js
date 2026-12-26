@@ -9,6 +9,7 @@ import Home from './nc/Home';
 import Apply from './nc/Apply';
 import { Investors, Jobs, About } from './nc/Pages';
 import Insights from './nc/Insights';
+import Feature from './nc/Feature';
 import Article from './nc/Article';
 
 export default function App() {
@@ -27,6 +28,7 @@ export default function App() {
             <Route path="/apply" element={<Apply />} />
             <Route path="/investors" element={<Investors />} />
             <Route path="/jobs" element={<Jobs />} />
+            <Route path="/feature" element={<Feature />} />
             <Route path="/about" element={<About />} />
             <Route path="/school/*" element={<School />} />
             <Route path="/interview" element={<Navigate to="/" replace />} />

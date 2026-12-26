@@ -4,14 +4,25 @@ import Frame from './Frame';
 import useNcBody from './useNcBody';
 import './nc.css';
 
-export var DM_URL = 'https://www.instagram.com/nocapvc';
+export var DM_URL = 'https://www.instagram.com/nocapvc/';
+export var LINKEDIN_URL = 'https://www.linkedin.com/company/nocapvc';
+
+export function Socials() {
+  return (
+    <div className="ls soc">
+      <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href={DM_URL} target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  );
+}
 
 export function NavLinks() {
   return (
     <>
       <Link to="/apply">Apply</Link>
       <Link to="/investors">Investors</Link>
-      <Link to="/blog">NoCap</Link>
+      <Link to="/blog">Primary Source</Link>
+      <Link to="/feature">Feature your story</Link>
       <Link to="/jobs">Jobs</Link>
       <Link to="/about">About</Link>
     </>
@@ -42,8 +53,9 @@ export default function Shell({ title, lead, children }) {
         {children}
       </main>
       <footer>
-        <div>© 2026 NoCap VC · Built in India, for the world. We introduce; we don't invest.</div>
+        <div>© NoCap VC · Est. 2025</div>
         <div className="ls"><Link to="/">Home</Link><NavLinks /></div>
+        <Socials />
       </footer>
     </div>
   );

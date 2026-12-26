@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { posts } from '../blog/BlogData';
 import Frame from './Frame';
+import { Socials } from './Shell';
 import useNcBody from './useNcBody';
 import './nc.css';
 
@@ -27,8 +28,10 @@ var AREAS = [
 ];
 
 /* Update these as the numbers change. */
-var NUMS = [['250', 'applications read', 'applications read so far'], ['31', 'investor meetings set up', 'investor meetings set up'], ['3', 'startups taken to investors', 'startups taken to investors']];
-var STATS = NUMS.map(function (n) { return n[0] + ' ' + n[2]; }).join(' · ');
+var NUMS = [["7", "venture funds"], ["3", "family offices"], ["51", "angel investors"]];
+// Edit the numbers here only. Both lines below read from these constants.
+var NETWORK = "Seven venture funds, three family offices and 51 angel investors. This is who sees the strongest applications.";
+var BAR = "250 founders applied in a single month. Three were taken to investors. We would rather send fewer, and be believed.";
 
 var u = function (n) { return { left: 'calc(' + n + '*var(--u))' }; };
 
@@ -47,7 +50,7 @@ export default function Home() {
         <button type="button" onClick={function () { setMenu(false); }}>Close</button>
         <Link to="/apply">Apply</Link>
         <Link to="/investors">Investors</Link>
-        <Link to="/blog">NoCap</Link>
+        <Link to="/blog">Primary Source</Link>
         <Link to="/jobs">Jobs</Link>
         <Link to="/about">About</Link>
       </div>
@@ -56,14 +59,14 @@ export default function Home() {
         <section className="hero" id="top">
           <div className="sq" aria-hidden="true">V</div>
           <h1 className="big-t"><span>Built in India,</span><span>for the world.</span></h1>
-          <div className="cp">NoCap VC © 2026</div><i className="cp-d" />
+          <div className="cp">NoCap VC · Est. 2025</div><i className="cp-d" />
           <img className="ridge" src="/nc/ridge.svg" alt="" />
           <div className="lab-l">Who we are:</div>
           <p className="stmt">Founders who made their own way. We make the introduction.</p>
           <Link className="lnk" to="/apply"><span aria-hidden="true">→</span> Apply as a founder</Link>
         </section>
 
-        <div className="proof" aria-label="So far">
+        <div className="proof" aria-label="Our investor network">
           {NUMS.map(function (n) { return <div key={n[0]}><b>{n[0]}</b><span>{n[1]}</span></div>; })}
         </div>
 
@@ -91,7 +94,8 @@ export default function Home() {
               </div>
             );
           })}
-          <div className="rw"><div className="k">So far:</div><div className="v"><p className="eth">{STATS}</p></div></div>
+          <div className="rw"><div className="k">Network:</div><div className="v"><p className="eth">{NETWORK}</p></div></div>
+          <div className="rw"><div className="k">The bar:</div><div className="v"><p className="eth">{BAR}</p></div></div>
         </section>
 
         <section className="panel" id="look">
@@ -106,7 +110,7 @@ export default function Home() {
           </div>
         </section>
 
-        <Link className="strip" to="/blog"><b>NoCap.</b><span>Founder stories and funding news from India's early-stage builders.</span><em>Read it →</em></Link>
+        <Link className="strip" to="/blog"><b>Primary Source.</b><span>The founder stories behind India's next companies, from the people who lived them.</span><em>Read it →</em></Link>
 
         <section className="nsec" id="ins">
           <div className="hd"><div className="no">4:</div><h2>Insights</h2><i className="dotr" />
@@ -147,14 +151,15 @@ export default function Home() {
         <section className="band" id="contact">
           <img src="/nc/band.svg" alt="" />
           <div className="l">Connect with us:</div>
-          <p className="m">If we don't try, who else will? Tell us what you're building.</p>
+          <p className="m">Great companies are decided early, before the market agrees. We find those founders and carry their work to the investors who can fund it.</p>
           <Link className="r" to="/apply"><span aria-hidden="true">→</span> Apply now</Link>
         </section>
       </main>
 
       <footer>
-        <div>© 2026 NoCap VC · Built in India, for the world. We introduce; we don't invest.</div>
-        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">NoCap</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link></div>
+        <div>© NoCap VC · Est. 2025</div>
+        <div className="ls"><Link to="/apply">Apply</Link><Link to="/investors">Investors</Link><Link to="/blog">Primary Source</Link><Link to="/feature">Feature your story</Link><Link to="/jobs">Jobs</Link><Link to="/about">About</Link></div>
+        <Socials />
       </footer>
     </div>
   );
