@@ -196,7 +196,7 @@ export default function Apply() {
   function reviewValue(q) {
     if (q.t === 'check') return q.o.filter(function (o) { return ans[o[0]]; }).map(function (o) { return o[1]; }).join(', ') || 'None selected';
     if (q.t === 'cofounder') return cof.has ? cof.name + ' | ' + cof.li : 'Solo';
-    return ans[q.k] || '—';
+    return ans[q.k] || 'Not answered';
   }
 
   var first = (ans.name.split(' ')[0]) || 'Founder';
@@ -316,7 +316,7 @@ export default function Apply() {
     }
     body = (
       <div className={'q' + (dir < 0 ? ' back' : '')} key={q.k}>
-        <div className="nsec">{pad(SECTIONS.indexOf(q.s) + 1)} — {q.s} <b>{pad(i + 1)} / {pad(N)}</b></div>
+        <div className="nsec">{pad(SECTIONS.indexOf(q.s) + 1)} · {q.s} <b>{pad(i + 1)} / {pad(N)}</b></div>
         <h2>{q.l}{q.req ? <span className="req" aria-hidden="true"> *</span> : null}</h2>
         {q.h ? <p className="hint">{q.h}</p> : null}
         <div className="ans">{inner}</div>
